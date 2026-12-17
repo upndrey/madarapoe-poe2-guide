@@ -1,0 +1,15 @@
+<svg viewBox="-150 -150 300 300" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#80512c"/><stop offset=".45" stop-color="#ffe4a0"/><stop offset="1" stop-color="#985323"/></linearGradient>
+ <g id="point" stroke="url(#gold)" stroke-width="1.5" fill="#23170f">
+ <path d="M-25 -106Q-6 -110 0 -145Q6 -110 25 -106L0 -96Z"/>
+ <path d="M0 -134L6 -111L0 -102L-6 -111Z" fill="url(#gold)"/>
+ <path d="M0 -117L3 -111L0 -106L-3 -111Z" fill="#0b8681" stroke="none"/>
+ </g>
+</defs>
+<g fill="none" stroke="url(#gold)">
+<circle r="114"/><circle r="110" stroke-width="4" stroke-dasharray="1 5.4"/>
+<circle r="100" stroke-width="3"/>
+</g>
+<use href="#point"/><use href="#point" transform="rotate(90)"/><use href="#point" transform="rotate(180)"/><use href="#point" transform="rotate(270)"/>
+</svg>
